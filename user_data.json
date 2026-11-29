@@ -208,7 +208,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-11-28T06:32:06.012175+00:00",
-      "last_seen": "2026-11-29T06:51:30.180304+00:00",
+      "last_seen": "2026-11-29T06:53:02.517563+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -223,7 +223,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 2,
-        "logins": 10
+        "logins": 23
       }
     },
     "8811195869": {
@@ -545,6 +545,12 @@
       "ts": "2026-11-29T06:42:39.448154+00:00",
       "uid": 8632154722,
       "action": "approve_bot",
+      "detail": "bot=38ff1bd599910ace"
+    },
+    {
+      "ts": "2026-11-29T06:53:11.621921+00:00",
+      "uid": 8971950251,
+      "action": "bot_download",
       "detail": "bot=38ff1bd599910ace"
     }
   ],
