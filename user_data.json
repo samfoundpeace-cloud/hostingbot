@@ -208,7 +208,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-11-28T06:32:06.012175+00:00",
-      "last_seen": "2026-11-28T06:32:45.020298+00:00",
+      "last_seen": "2026-11-29T06:39:43.368092+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -222,8 +222,8 @@
       "bot_slots_bonus": 0,
       "stats": {
         "commands": 0,
-        "bots_uploaded": 1,
-        "logins": 4
+        "bots_uploaded": 2,
+        "logins": 6
       }
     },
     "8811195869": {
@@ -399,6 +399,31 @@
       "last_error": "════════════════ START 2026-11-28T09:37:59.281634+00:00 ════════════════\n  File \"/app/sandbox/8971950251_95fa11787c499643/luffy.py\", line 2260\n    \"{t} ᴋᴀʟɪ ᴋᴜᴛᴛɪ ᴋɪ ᴄʜᴜᴛ sᴀ ɴɪᴋʟᴀ ᴋᴜᴛᴛᴀ ᴋᴀ ᴘɪʟʟᴀ👻 ᴛᴇʀʏ ᴍᴀᴀ ʜᴀᴄᴋʟᴀ ᴋʀ ᴍᴀʀ ᴊᴀʏᴇ🤣\",{t} ᴛᴇʀʏ ᴅᴀᴅɪ ᴋ ᴄʜᴜᴛᴀᴅ ᴍᴀ ᴀᴀᴍ ᴋᴀ ᴛʀᴇᴇ ʟɢᴀᴋᴇ 𝐋ᴜɴ ғᴇᴋ ᴍʀ ᴍᴀʀᴋᴇ ᴛᴏʀᴜɴɢᴀ😘🤩\",\n                                                                                                                                                       ^\nSyntaxError: invalid character '😘' (U+1F618)",
       "last_exit_code": 1,
       "last_exit_at": "2026-11-28T09:37:59.757347+00:00"
+    },
+    "38ff1bd599910ace": {
+      "_id": "38ff1bd599910ace",
+      "owner": 8971950251,
+      "name": "prefixslow",
+      "dir": "/app/sandbox/8971950251_38ff1bd599910ace",
+      "created": "2026-11-29T06:39:45.080239+00:00",
+      "enc_files": [
+        {
+          "key_id": "8XRzETK1W-hBAQPYiwI0aQ",
+          "enc_path": "/app/storage/encfiles/8971950251/1795934385_prefixslow_py.enc",
+          "filename": "prefixslow.py",
+          "rel_path": "prefixslow.py"
+        }
+      ],
+      "env": {},
+      "status": "pending_approval",
+      "cron": {},
+      "security_scan": {
+        "verdict": "SUSPICIOUS",
+        "risk_score": 10,
+        "summary": "🔍 File suspicious hai. Admin se manual review karwao."
+      },
+      "gh_synced_at": 0,
+      "approval_status": "pending"
     }
   },
   "payments": [],
@@ -557,6 +582,14 @@
       "filename": "luffy.py",
       "verdict": "SUSPICIOUS",
       "risk_score": 15,
+      "summary": "🔍 File suspicious hai. Admin se manual review karwao."
+    },
+    {
+      "ts": "2026-11-29T06:39:45.550897+00:00",
+      "uid": "8971950251",
+      "filename": "prefixslow.py",
+      "verdict": "SUSPICIOUS",
+      "risk_score": 10,
       "summary": "🔍 File suspicious hai. Admin se manual review karwao."
     }
   ]
