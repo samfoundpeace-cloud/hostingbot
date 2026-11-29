@@ -32,7 +32,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-11-22T11:43:18.094251+00:00",
-      "last_seen": "2026-11-29T09:01:49.729102+00:00",
+      "last_seen": "2026-11-29T09:03:40.304619+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -47,7 +47,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 0,
-        "logins": 2
+        "logins": 3
       }
     },
     "8619238336": {
