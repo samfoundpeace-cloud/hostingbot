@@ -7,7 +7,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-11-22T11:29:08.986872+00:00",
-      "last_seen": "2026-11-30T15:48:00.705955+00:00",
+      "last_seen": "2026-11-30T16:55:25.603594+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -22,7 +22,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 0,
-        "logins": 102
+        "logins": 110
       }
     },
     "5263003915": {
@@ -431,7 +431,13 @@
     }
   },
   "payments": [],
-  "admins": {},
+  "admins": {
+    "8687018766": {
+      "role": "manage-users",
+      "added": "2026-11-30T16:54:53.298288+00:00",
+      "by": 8632154722
+    }
+  },
   "audit": [
     {
       "ts": "2026-11-22T11:43:32.540984+00:00",
@@ -558,6 +564,12 @@
       "uid": 8632154722,
       "action": "export_data",
       "detail": "file=astrous_export_20261130_145025.zip"
+    },
+    {
+      "ts": "2026-11-30T16:54:53.301062+00:00",
+      "uid": 8632154722,
+      "action": "admin_add",
+      "detail": "uid=8687018766 role=manage-users"
     }
   ],
   "coupons": {},
