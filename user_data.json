@@ -7,7 +7,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-11-22T11:29:08.986872+00:00",
-      "last_seen": "2026-11-29T17:48:19.108344+00:00",
+      "last_seen": "2026-11-30T14:51:16.251023+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -22,7 +22,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 0,
-        "logins": 88
+        "logins": 101
       }
     },
     "5263003915": {
@@ -552,6 +552,12 @@
       "uid": 8971950251,
       "action": "bot_download",
       "detail": "bot=38ff1bd599910ace"
+    },
+    {
+      "ts": "2026-11-30T14:50:25.865621+00:00",
+      "uid": 8632154722,
+      "action": "export_data",
+      "detail": "file=astrous_export_20261130_145025.zip"
     }
   ],
   "coupons": {},
